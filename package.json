@@ -1,0 +1,24 @@
+{
+  "name": "avaliacaobackend",
+  "version": "1.0.0",
+  "description": "Avaliacao backend",
+  "homepage": "https://github.com/lzzx047/AvaliacaoBackend#readme",
+  "bugs": {
+    "url": "https://github.com/lzzx047/AvaliacaoBackend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lzzx047/AvaliacaoBackend.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
